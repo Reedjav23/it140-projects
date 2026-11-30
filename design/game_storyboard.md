@@ -1,67 +1,52 @@
-# Project One Storyboard | Text-Based Adventure Game
+Project One Storyboard | Text-Based Adventure Game
 
-> Complete the `TODO:` prompts using your own game idea. This file is a graded
-> Project One deliverable and later becomes a reference for Project Two.
+Theme and Storyline
 
-## Theme and Storyline
+Theme:
 
-**Theme:**
+The Haunted Mansion is a mystery and adventure game that takes place inside an abandoned mansion filled with magical objects, hidden secrets, and supernatural dangers.
 
-TODO: Name and briefly describe your game's theme.
+Storyline:
 
-**Storyline:**
+The player enters an abandoned mansion to collect six magical items needed to break an ancient curse. The player must explore eight different rooms and collect the Ancient Book, Silver Sword, Crystal Lens, Magical Flower, Healing Potion, and Golden Key. An evil ghost named the Mansion Keeper protects the mansion and waits in the Throne Room. The player must collect all six items before entering the Throne Room. If the player encounters the ghost before collecting everything, the game ends and the player loses. If all six items are collected first, the player wins by breaking the curse.
 
-TODO: In one short paragraph, explain the setting, the player's goal, the items
-the player must gather, and the threat created by the villain.
-
-## Rooms
+Rooms
 
 Project One requires a minimum of eight rooms.
 
-1. TODO: Start room
-2. TODO: Room
-3. TODO: Room
-4. TODO: Room
-5. TODO: Room
-6. TODO: Room
-7. TODO: Room
-8. TODO: Villain room
+1. Entrance Hall (Start Room)
+2. Library
+3. Armory
+4. Observatory
+5. Garden
+6. Kitchen
+7. Study
+8. Throne Room (Villain Room)
 
-Add more rooms if your design needs them.
+Items
 
-## Items
+The game contains six collectible items.
 
-With the minimum eight-room design, Project One requires at least six items.
-Every room except the start room and villain room must contain one item.
+1. Ancient Book - Library
+2. Silver Sword - Armory
+3. Crystal Lens - Observatory
+4. Magical Flower - Garden
+5. Healing Potion - Kitchen
+6. Golden Key - Study
 
-1. TODO: Item
-2. TODO: Item
-3. TODO: Item
-4. TODO: Item
-5. TODO: Item
-6. TODO: Item
+The Entrance Hall is the starting room and does not contain an item. The Throne Room contains the villain and does not contain an item.
 
-If you add rooms beyond the minimum, add an item for every additional room
-except the start room and villain room.
+Villain
 
-## Villain
+The villain is the Mansion Keeper, an evil ghost who protects the mansion and its ancient curse. The player must collect all six items before entering the Throne Room. Entering the villain’s room before collecting all items results in a game over.
 
-TODO: Identify and briefly describe the villain.
+Game Rules
 
-## Storyboard and Map Check
-
-Before submitting, compare this storyboard with `game_map.drawio`.
-
-* [ ] I included eight (8) rooms.
-* [ ] I included six (6) collectable items.
-* [ ] The start room has no item.
-* [ ] The villain room has no item.
-* [ ] Every room except the start room and villain room contains one item.
-* [ ] Room, item, and villain names match my map.
-* [ ] The map allows the player to collect all required items before the
-  villain is encountered.
-
-## Project Two Handoff
-
-Keep this file after Project One. In Module Seven, use these names and design
-choices when building the final room/item dictionary and player-facing output.
+* The player starts in the Entrance Hall.
+* The player can move north, south, east, or west.
+* The player can collect an item by entering the get command.
+* Each room contains only one item, except the starting room and villain room.
+* Collected items are added to the player’s inventory.
+* The player must collect all six items to win.
+* Entering the Throne Room before collecting all six items results in losing the game.
+* The player wins by collecting all six items and then entering the Throne Room.
