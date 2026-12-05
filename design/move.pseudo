@@ -7,19 +7,93 @@
 # Write pseudocode, not Python code. Use clear indentation and course-appropriate
 # keywords such as INPUT, OUTPUT, IF, ELSE, WHILE, SET, or similar terms.
 
-# TODO 1: Identify the information the movement process needs.
-# Consider the player's current room and movement command.
 
-# TODO 2: Prompt for and receive the player's movement command.
+# TODO 1: Identify required information
+SET current_room = "Entrance Hall"
+SET game_over = FALSE
 
-# TODO 3: Validate whether the requested movement is possible from the
-# current room. Show the decision clearly.
+# TODO 2: Ask player for movement command
+WHILE game_over == FALSE
+    OUTPUT "Enter direction: north, south, east, or west"
+    INPUT direction
+    SET direction = lowercase(direction)
 
-# TODO 4: Describe what happens when the movement command is valid.
-# Include the room update and player output.
+# TODO 3, 4, AND 5: Validate and process movement
+    IF current_room == "Entrance Hall"
+        IF direction == "west"
+            SET current_room = "Library"
+        ELSE
+            OUTPUT "You cannot move in that direction."
+        END IF
 
-# TODO 5: Describe what happens when the movement command is invalid.
-# Include the output the player should receive.
+    ELSE IF current_room == "Library"
+        IF direction == "east"
+            SET current_room = "Entrance Hall"
+        ELSE IF direction == "north"
+            SET current_room = "Armory"
+        ELSE
+            OUTPUT "You cannot move in that direction."
+        END IF
 
-# TODO 6: Show how movement fits into repeated gameplay.
-# The final game continues accepting commands until a required ending occurs.
+    ELSE IF current_room == "Armory"
+        IF direction == "south"
+            SET current_room = "Library"
+        ELSE IF direction == "north"
+            SET current_room = "Observatory"
+        ELSE
+            OUTPUT "You cannot move in that direction."
+        END IF
+
+    ELSE IF current_room == "Observatory"
+        IF direction == "south"
+            SET current_room = "Armory"
+        ELSE IF direction == "east"
+            SET current_room = "Grand Ballroom"
+        ELSE
+            OUTPUT "You cannot move in that direction."
+        END IF
+
+    ELSE IF current_room == "Grand Ballroom"
+        IF direction == "west"
+            SET current_room = "Observatory"
+        ELSE IF direction == "east"
+            SET current_room = "Master Bedroom"
+        ELSE
+            OUTPUT "You cannot move in that direction."
+        END IF
+
+    ELSE IF current_room == "Master Bedroom"
+        IF direction == "west"
+            SET current_room = "Grand Ballroom"
+        ELSE IF direction == "south"
+            SET current_room = "Dungeon"
+        ELSE
+            OUTPUT "You cannot move in that direction."
+        END IF
+
+    ELSE IF current_room == "Dungeon"
+        IF direction == "north"
+            SET current_room = "Master Bedroom"
+        ELSE IF direction == "west"
+            SET current_room = "Villain's Room"
+        ELSE
+            OUTPUT "You cannot move in that direction."
+        END IF
+
+    ELSE IF current_room == "Villain's Room"
+    IF inventory contains all six items
+        OUTPUT "You defeated the villain! You win!"
+        SET game_over = TRUE
+    ELSE
+        OUTPUT "The villain caught you! You lose!"
+        SET game_over = TRUE
+    END IF
+END IF
+
+# TODO 6: Continue gameplay
+    OUTPUT "Current room: " + current_room
+
+END WHILE
+
+END
+
